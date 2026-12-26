@@ -1,0 +1,3 @@
+cargo:rerun-if-changed=C:\Users\admin\Desktop\新建文件夹\MultiDesk\assets/multidesk.ico
+cargo:rerun-if-changed=C:\Users\admin\Desktop\新建文件夹\MultiDesk\assets/multidesk-tray.ico
+cargo:rustc-link-arg=C:\Users\admin\Desktop\新建文件夹\MultiDesk\target\release\build\multidesk/79eb082e4a39c114\out\multidesk_res.o

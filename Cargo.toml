@@ -1,0 +1,13 @@
+[package]
+name = "multidesk"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Windows 原生虚拟桌面管理器：毫秒级可自定义热键切换、共享任务栏与托盘"
+
+[dependencies]
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1

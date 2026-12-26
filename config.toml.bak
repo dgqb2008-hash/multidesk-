@@ -1,0 +1,19 @@
+# MultiDesk 配置文件
+# 热键格式: [Ctrl+][Alt+][Shift+][Win+]<键名>
+
+[general]
+desktop_count = 3
+show_tray_icon = true
+
+[hotkeys]
+"action.close_desktop" = "Alt+W"
+"action.new_desktop" = "Alt+N"
+"action.next_desktop" = "Alt+Right"
+"action.prev_desktop" = "Alt+Left"
+"action.settings" = "Alt+0"
+"desktop.1" = "Alt+1"
+"desktop.2" = "Alt+2"
+"desktop.3" = "Alt+3"
+
+[desktop_passwords]
+"20FA5510-E160-4838-8AD7-8F7B0697C2D4" = "AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAbCNzWrAymkO2dWfHqdF1twAAAAACAAAAAAAQZgAAAAEAACAAAACLfWsItSCEI6dfin84YQoxKWgejbra/2DuQxHy6+VZUwAAAAAOgAAAAAIAACAAAABrrI9Qfax16JcfeNv9H0i5DuVBQ/QSB0c/PGJWIX8OdBAAAADFHYn6d5HkK9tLkfjxh52MQAAAAMs1Hxej4aiLQ5Ef2BMT2GYpwfJnueMFU7liS/GJL3zXWaHc2tmWtj/exlIugu6xd+1K+jEHzBhe1/SlRhjPRC0="

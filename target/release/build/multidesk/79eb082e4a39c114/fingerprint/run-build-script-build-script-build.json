@@ -1,0 +1,1 @@
+{"rustc":5359541025458851616,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[15547824367076593838,"build_script_build",false,12796159829790792198]],"local":[{"RerunIfChanged":{"output":"release\\build\\multidesk/79eb082e4a39c114\\run\\stdout","paths":["assets/multidesk.ico","assets/multidesk-tray.ico"]}}],"rustflags":[],"config":0,"compile_kind":0}
